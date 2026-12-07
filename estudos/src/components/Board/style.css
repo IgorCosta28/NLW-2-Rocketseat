@@ -1,0 +1,10 @@
+#table{
+    display: flex;
+    flex-direction: column;
+    background-color: lightcoral;
+    width: 90%;
+    height: 90%;
+}
+.board_row{
+    display: flex;
+}

@@ -1,0 +1,11 @@
+#square{
+    background-color: rgb(113, 243, 120);
+    width: 10rem;
+    height: 10rem;
+    margin: 10px;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: 700;
+}

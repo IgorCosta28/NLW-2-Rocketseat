@@ -1,0 +1,12 @@
+.square{
+    width: 5rem;
+    height: 5rem;
+    background-color: transparent;
+    border: 1px solid #ffff;
+    color: #fff;
+    font-size: 20pt;
+}
+
+.square:hover{
+    background-color: indigo    ;
+}

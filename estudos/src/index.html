@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root">
+        <h1>Time Day</h1>
+        <h2>Is it <span id="time"></span></h2>
+    </div>
+
+    <script>
+        const time = document.getElementById('time')
+        
+
+        const timeNew = ()=>{
+            const dateTime = new Date()
+            return dateTime.toLocaleTimeString()
+        }
+
+        const timeId = setInterval(()=>{
+            time.innerHTML = timeNew()
+        },1000)
+
+        
+    </script>
+</body>
+</html>
